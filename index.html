@@ -369,7 +369,7 @@ ol.steps li div{padding-top:4px}
 .demo{padding:56px 0 80px}
 .demo .frame{position:relative;width:100%;aspect-ratio:2;max-height:80vh;max-height:80svh;border-radius:16px;overflow:hidden;background:var(--soft);border:1px solid var(--line);margin-top:8px}
 .demo .frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
-.demo .tips{display:flex;flex-wrap:wrap;gap:10px 28px;margin-top:20px;color:var(--mute);font-size:15px}
+.dgrp{margin-top:40px}.dgrp h3{font-size:22px;font-weight:900;display:flex;align-items:center;gap:10px}.dgrp h3 span{font-size:13px;font-weight:500;color:var(--mute);background:var(--or-tint);border-radius:99px;padding:3px 10px}.dgrp p{margin:6px 0 14px;color:var(--mute)}.demo .tips{display:flex;flex-wrap:wrap;gap:10px 28px;margin-top:-20px;color:var(--mute);font-size:15px}
 .demo .tips b{color:var(--ink)}
 @media(max-width:700px){.demo .frame{aspect-ratio:auto;height:70svh;max-height:none}}
 </style>
@@ -377,9 +377,12 @@ ol.steps li div{padding-top:4px}
 <a class="crumb" href="#inicio">‹ Centro de ayuda</a>
 <span class="tag">Demo</span>
 <h2>Prueba la plataforma por tu cuenta</h2>
-<p class="lead">Un recorrido interactivo de 30 pasos por SensiGas Gasera: el detalle de un tanque, vincular un dispositivo, crear usuarios y el mapa de Ventas y logística.</p>
-<div class="frame"><iframe src="https://app.supademo.com/embed/cmxqsy6wr0109qmxs9p1wku3x?embed_v=2&amp;utm_source=embed" loading="lazy" title="S4iot Demo" allow="clipboard-write" allowfullscreen></iframe></div>
+<p class="lead">Dos recorridos interactivos por SensiGas Gasera. Empieza por el rápido para ubicarte en la plataforma y sigue con el completo para ver cada función.</p>
 <div class="tips"><span>Haz clic en el punto resaltado de cada pantalla para avanzar.</span></div>
+<div class="dgrp"><h3>Recorrido rápido <span>8 pasos</span></h3><p>Administración, filtro por ciudad, Ventas y logística y Clientes.</p>
+<div class="frame" style="aspect-ratio:2.03"><iframe src="https://app.supademo.com/embed/cmxrw519300r4qmcb4r7xcrjo?embed_v=2&amp;utm_source=embed" loading="lazy" title="Recorrido rápido por SensiGas Gasera" allow="clipboard-write" allowfullscreen></iframe></div></div>
+<div class="dgrp"><h3>Recorrido completo <span>30 pasos</span></h3><p>El detalle de un tanque, vincular un dispositivo, crear usuarios y el mapa de Ventas y logística.</p>
+<div class="frame"><iframe src="https://app.supademo.com/embed/cmxqsy6wr0109qmxs9p1wku3x?embed_v=2&amp;utm_source=embed" loading="lazy" title="Recorrido completo por SensiGas Gasera" allow="clipboard-write" allowfullscreen></iframe></div></div>
 </div></section>
 <style>
 footer{background:#1d1d1f;color:#d6d6d6;padding:40px 0;font-size:15px}
@@ -402,7 +405,7 @@ const idx=[
 ["#configurar-dispositivo","Configurar dispositivo","cliente dispositivo instalación muchos dispositivos pasos"],
 ["#crear-cliente","Paso 1: Crear un cliente","nuevo cliente alta registrar rfc razón social editar eliminar"],
 ["#vincular-dispositivo","Paso 2: Vincular un dispositivo","asignar dispositivo id qr capacidad tanque dirección responsable configuración avanzada"],
-["#demo","Demo interactivo","demo prueba recorrido interactivo supademo plataforma"],
+["#demo","Demo interactivo","demo prueba recorrido rápido completo interactivo supademo plataforma"],
 ["#instalacion","Paso 3: Instalar el dispositivo","instalador usuario nuevo usuario rol contraseña instalación en sitio física"]];
 const q=document.getElementById('q'),hits=document.getElementById('hits');
 const norm=s=>s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'');
