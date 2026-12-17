@@ -8,7 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#16120f);--soft:light-dark(#f7f7f8,#211b17);--line:light-dark(#e4e4e7,#3a302a);--ink:light-dark(#1d1d1f,#f4efea);--mute:light-dark(#5f6168,#b9aea5);--or:#ff5a0a;--or-ink:light-dark(#d94600,#ff8a4c);--or-tint:light-dark(#fff1e9,#3a2216);--green:light-dark(#2e9e3f,#5cc56b);--red:#e0322b}
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#16120f);--soft:light-dark(#f7f7f8,#211b17);--line:light-dark(#e4e4e7,#3a302a);--ink:light-dark(#1d1d1f,#f4efea);--mute:light-dark(#5f6168,#b9aea5);--or:#ff5a0a;--or-ink:light-dark(#d94600,#ff8a4c);--or-tint:light-dark(#f1f1f3,#26292e);--char:#17191d;--green:light-dark(#2e9e3f,#5cc56b);--red:#e0322b}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Roboto,system-ui,sans-serif;overflow-x:clip}
@@ -39,7 +39,7 @@ header nav a:hover{background:var(--soft)}
 </div></header>
 
 <style>
-.hero{background:var(--or);color:#fff;padding:56px 0 0;overflow:hidden}
+.hero{background:var(--char);background-image:radial-gradient(circle at 85% 20%,rgba(255,90,10,.16),transparent 45%);color:#fff;padding:56px 0 0;overflow:hidden}.hero h1 em{font-style:normal;color:#ff7a33}
 .hero .wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:40px;align-items:end}
 .hero h1{font-size:clamp(36px,5vw,52px);font-weight:900;letter-spacing:-.02em;margin-bottom:16px}
 .hero p{font-size:18px;max-width:30em;margin:0 0 24px;color:#fff}
@@ -56,13 +56,13 @@ header nav a:hover{background:var(--soft)}
 .kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-bottom:12px}.kpis div{border:1px solid var(--line);border-radius:8px;padding:8px;font-size:10.5px;color:var(--mute)}.kpis b{display:block;text-align:right;font-size:17px;font-weight:500;color:var(--ink)}
 .mini{width:100%;border-collapse:collapse}.mini th{font-weight:500;text-align:left;padding:6px;border-bottom:1px solid var(--line)}.mini td{padding:6px;border-bottom:1px solid var(--line)}
 .dot{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:4px;background:var(--green)}.dot.r{background:var(--red)}.dot.o{background:#f39a1d}
-.sample{font-size:12px;color:rgba(255,255,255,.85);margin:8px 0 0}
+.sample{font-size:12px;color:rgba(255,255,255,.6);margin:8px 0 0}
 @media(max-width:900px){.hero .wrap{grid-template-columns:1fr}.search{margin-bottom:8px}.hits{margin:4px 0 16px}}
 @media(max-width:560px){.app{grid-template-columns:1fr}.side{display:none}.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.mini .x{display:none}}
 </style>
 <section class="hero view" id="inicio" data-view="inicio"><div class="wrap">
 <div>
-<h1>Aprende a usar SensiGas Gasera</h1>
+<h1>Aprende a usar <em>SensiGas Gasera</em></h1>
 <p>Guías paso a paso y videos cortos para dar de alta clientes, vincular dispositivos y dejar cada tanque en monitoreo.</p>
 <label class="search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg><input id="q" type="search" placeholder="¿Qué quieres hacer? Ej. vincular dispositivo" aria-label="Buscar en el centro de ayuda" autocomplete="off"></label>
 <ul class="hits" id="hits" hidden></ul>
@@ -112,7 +112,7 @@ header nav a[aria-current]{background:var(--or-tint);color:var(--or-ink)}
 <style>
 .band{padding:72px 0}.band.soft{background:var(--soft)}
 .lead{font-size:18px;color:var(--mute);max-width:42em;margin:12px 0 36px}
-.tag{display:inline-block;font-size:13px;font-weight:700;color:var(--or-ink);background:var(--or-tint);padding:4px 10px;border-radius:99px;margin-bottom:14px}
+.tag{display:inline-block;font-size:13px;font-weight:700;color:var(--mute);background:var(--or-tint);padding:4px 10px;border-radius:99px;margin-bottom:14px}
 .sub{margin-top:64px}.sub>h3{font-size:clamp(22px,3vw,28px);font-weight:900}.sub>p.intro{color:var(--mute);margin:8px 0 24px;max-width:42em;font-size:17px}
 .ill{background:var(--soft);border-radius:18px;padding:20px}
 .ill svg{display:block;width:100%;height:auto}
@@ -120,7 +120,7 @@ header nav a[aria-current]{background:var(--or-tint);color:var(--or-ink)}
 .legend{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:20px}
 .legend>div{display:grid;grid-template-columns:32px minmax(0,1fr);gap:10px}
 .legend b{display:block}.legend p{margin:2px 0 0;color:var(--mute);font-size:15px}
-.num{width:32px;height:32px;border-radius:50%;background:var(--or);color:#fff;display:grid;place-items:center;font-weight:900}
+.num{width:32px;height:32px;border-radius:50%;background:var(--ink);color:var(--bg);display:grid;place-items:center;font-weight:900}
 .devs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
 .dev{border:1px solid var(--line);border-radius:14px;padding:20px;background:var(--bg);display:flex;flex-direction:column;gap:10px}
 .dev b{font-size:18px}.dev .fq{font-size:15px;font-weight:700;color:var(--or-ink)}
@@ -180,10 +180,10 @@ header nav a[aria-current]{background:var(--or-tint);color:var(--or-ink)}
 <text x="672" y="160" font-size="38" font-weight="900" fill="var(--ink)">40%</text>
 <rect x="672" y="178" width="166" height="10" rx="5" fill="var(--line)"/><rect x="672" y="178" width="66" height="10" rx="5" fill="#2e9e3f"/>
 <g font-size="15" font-weight="700" fill="var(--ink)">
-<circle cx="330" cy="215" r="14" fill="#ff5a0a"/><text x="330" y="220" text-anchor="middle" fill="#fff">1</text><text x="352" y="220">Flotador</text>
-<circle cx="100" cy="70" r="14" fill="#ff5a0a"/><text x="100" y="75" text-anchor="middle" fill="#fff">2</text><text x="122" y="75">Carátula</text>
-<circle cx="100" cy="28" r="14" fill="#ff5a0a"/><text x="100" y="33" text-anchor="middle" fill="#fff">3</text><text x="122" y="33">SensiGas</text>
-<circle cx="672" cy="240" r="14" fill="#ff5a0a"/><text x="672" y="245" text-anchor="middle" fill="#fff">4</text><text x="694" y="245">Plataforma</text>
+<circle cx="330" cy="215" r="14" fill="var(--ink)"/><text x="330" y="220" text-anchor="middle" fill="var(--bg)">1</text><text x="352" y="220">Flotador</text>
+<circle cx="100" cy="70" r="14" fill="var(--ink)"/><text x="100" y="75" text-anchor="middle" fill="var(--bg)">2</text><text x="122" y="75">Carátula</text>
+<circle cx="100" cy="28" r="14" fill="var(--ink)"/><text x="100" y="33" text-anchor="middle" fill="var(--bg)">3</text><text x="122" y="33">SensiGas</text>
+<circle cx="672" cy="240" r="14" fill="var(--ink)"/><text x="672" y="245" text-anchor="middle" fill="var(--bg)">4</text><text x="694" y="245">Plataforma</text>
 </g>
 </svg>
 </div>
@@ -247,23 +247,23 @@ header nav a[aria-current]{background:var(--or-tint);color:var(--or-ink)}
 .flow{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
 .step{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:24px;text-decoration:none;color:var(--ink);display:flex;flex-direction:column;gap:8px;transition:border-color .15s}
 .step:hover{border-color:var(--or)}
-.step .n{width:40px;height:40px;border-radius:50%;background:var(--or);color:#fff;display:grid;place-items:center;font-weight:900;font-size:18px}
+.step .n{width:40px;height:40px;border-radius:50%;background:var(--ink);color:var(--bg);display:grid;place-items:center;font-weight:900;font-size:18px}
 .step p{margin:0;color:var(--mute)}.step .who{font-size:13px;font-weight:500;color:var(--or-ink);margin-top:auto}
 .many{margin-top:24px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:28px;align-items:center;background:var(--or-tint);border-radius:14px;padding:24px 28px}
 .tree{display:flex;align-items:center;gap:18px}
-.tree .c{background:var(--or);color:#fff;border-radius:10px;padding:12px 16px;font-weight:700;white-space:nowrap}
-.tree .ds{display:grid;gap:6px;padding-left:18px;border-left:2px solid var(--or)}
+.tree .c{background:var(--ink);color:var(--bg);border-radius:10px;padding:12px 16px;font-weight:700;white-space:nowrap}
+.tree .ds{display:grid;gap:6px;padding-left:18px;border-left:2px solid var(--mute)}
 .tree .ds span{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:5px 10px;font-size:13px;font-family:ui-monospace,monospace;position:relative}
-.tree .ds span::before{content:"";position:absolute;left:-19px;top:50%;width:18px;border-top:2px solid var(--or)}
-.many p{margin:0;font-size:17px}.many b{color:var(--or-ink)}
+.tree .ds span::before{content:"";position:absolute;left:-19px;top:50%;width:18px;border-top:2px solid var(--mute)}
+.many p{margin:0;font-size:17px}.many b{color:var(--ink)}
 .part{padding-top:72px;margin-top:72px;border-top:1px solid var(--line)}
 .guide{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:start}
 .part h3{font-size:clamp(26px,3.5vw,36px);font-weight:900}
-.before{border-left:4px solid var(--or);background:var(--or-tint);padding:12px 16px;border-radius:0 10px 10px 0;margin:20px 0}
+.before{border-left:4px solid var(--ink);background:var(--or-tint);padding:12px 16px;border-radius:0 10px 10px 0;margin:20px 0}
 .before p{margin:0}
 ol.steps{list-style:none;padding:0;margin:0;counter-reset:s;display:grid;gap:14px}
 ol.steps>li{counter-increment:s;display:grid;grid-template-columns:32px minmax(0,1fr);gap:12px}
-ol.steps>li::before{content:counter(s);width:32px;height:32px;border-radius:50%;border:2px solid var(--or);color:var(--or-ink);font-weight:700;display:grid;place-items:center;font-size:14px}
+ol.steps>li::before{content:counter(s);width:32px;height:32px;border-radius:50%;border:2px solid var(--line);color:var(--ink);font-weight:700;display:grid;place-items:center;font-size:14px}
 ol.steps li div{padding-top:4px}
 .sticky{position:sticky;top:88px;display:grid;gap:16px}
 .embed{position:relative;padding-bottom:56.1458%;height:0;border-radius:14px;overflow:hidden;background:#1d1d1f}.embed iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
