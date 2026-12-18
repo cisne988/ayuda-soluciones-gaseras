@@ -180,9 +180,6 @@ header nav a[aria-current]{background:var(--or-tint);color:var(--or-ink)}
 <div><b>Frecuencia de captura</b><p>Cada cuántas horas el dispositivo lee el nivel. 1 = cada hora, 24 = una vez al día.</p></div>
 <div><b>Hora de transmisión</b><p>Hora del día, de 0 a 23, en que el dispositivo envía sus lecturas. 6 = 6:00 am, 23 = 11:00 pm.</p></div>
 </div>
-<h4 style="margin:36px 0 0;font-size:18px">Horarios predefinidos por tipo de actividad</h4>
-<p style="color:var(--mute);margin:6px 0 0">Al vincular un dispositivo, sus parámetros se ajustan según la actividad del tanque. Se pueden cambiar en Configuración avanzada.</p>
-<div class="scroll"><table class="params stack"><thead><tr><th>Actividad</th><th>Para qué tanques</th><th>Lectura cada</th><th>Transmite a las</th><th>Alarma gas bajo</th></tr></thead><tbody id="acts"></tbody></table></div>
 </div>
 
 <div class="sub" id="alertas">
@@ -320,7 +317,7 @@ ol.steps li div{padding-top:4px}
 <li><div>En <b>ID del dispositivo</b>, abre la lista y elige el código. Escribe parte del código para filtrar.</div></li>
 <li><div>Llena <b>Cantidad del tanque (lts)</b>, <b>Correo electrónico</b>, <b>Correo secundarios</b>, <b>Unidad</b> (opcional) y <b>Responsable</b>.</div></li>
 <li><div>Llena la <b>Dirección del dispositivo</b>. Las referencias ayudan al instalador a encontrar el tanque.</div></li>
-<li><div>Solo si el tanque necesita otros horarios o alertas, entra a <b>Configuración avanzada</b> (ver <a href="#transmisiones">horarios por actividad</a>).</div></li>
+<li><div>Solo si el tanque necesita otros horarios o alertas, entra a <b>Configuración avanzada</b> (ver <a href="#transmisiones">horarios de transmisión</a>).</div></li>
 <li><div>Da clic en <b>Guardar</b>. El dispositivo queda vinculado y el conteo de dispositivos del cliente sube en 1.</div></li>
 </ol>
 </div>
@@ -478,11 +475,9 @@ footer a{color:#ff8a4c}
 
 <script>
 {
-const acts=[["Residencial","Casas y departamentos de baja densidad","24 h","6:00 am","15%"],["Restaurante","Restaurantes","1 h","6:00 am","15%"],["Hotel","Hoteles","6 h","6:00 am","15%"],["Industrial","Procesos industriales y de manufactura","1 h","6:00 am","15%"],["Inventario","Tanques para administrar inventario","1 h","11:00 pm","15%"],["TRS","Tanques o pipas de transporte de gas","1 h","11:00 pm","15%"]];
-document.getElementById('acts').innerHTML=acts.map(r=>'<tr>'+r.map(c=>'<td>'+c+'</td>').join('')+'</tr>').join('');
 const idx=[
 ["#como-funciona","Cómo funciona SensiGas","flotador carátula lectura nivel instalación entre flotador y carátula plataforma"],
-["#transmisiones","Horarios de transmisión por dispositivo","sensigas plus magnetel 4 8 pulgadas transmisión frecuencia captura hora actividad residencial restaurante hotel industrial inventario trs"],
+["#transmisiones","Horarios de transmisión por dispositivo","sensigas plus magnetel 4 8 pulgadas transmisión frecuencia captura hora"],
 ["#alertas","Alertas de gas bajo y recarga","alarma gas bajo recarga sensibilidad estado rojo verde transmitir batería"],
 ["#configurar-dispositivo","Configurar dispositivo","cliente dispositivo instalación muchos dispositivos pasos"],
 ["#crear-cliente","Paso 1: Crear un cliente","nuevo cliente alta registrar rfc razón social editar eliminar"],
